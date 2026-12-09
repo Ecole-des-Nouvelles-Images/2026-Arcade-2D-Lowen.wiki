@@ -9,7 +9,7 @@
 * [Support](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#support)
 * [Histoire du jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#histoire-du-jeu)
 
-## [Gameplay](
-*[Déroulements des manches](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay#d%C3%A9roulements-des-manches)
-*[Interaction avec les autres joueurs](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay#interaction-avec-les-autres-joueurs)
-*[Modes de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay#interaction-avec-les-autres-joueurs)
+## [Gameplay](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay)
+* [Déroulements des manches](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay#d%C3%A9roulements-des-manches)
+* [Interaction avec les autres joueurs](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay#interaction-avec-les-autres-joueurs)
+* [Modes de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay#interaction-avec-les-autres-joueurs)
