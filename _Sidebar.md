@@ -8,3 +8,8 @@
 * [Genre](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#genre)
 * [Support](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#support)
 * [Histoire du jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#histoire-du-jeu)
+
+## [Gameplay](
+*[Déroulements des manches(
+*[Interaction avec les autres joueurs](
+*[Modes de jeu](
