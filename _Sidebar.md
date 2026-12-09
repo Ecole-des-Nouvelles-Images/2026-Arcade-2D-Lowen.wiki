@@ -3,13 +3,8 @@
 ## [Home](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki)
 
 ## [Aperçu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki)
-
-## [Introduction](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#introduction)
-
-## [Contexte](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#contexte)
-
-## [Genre](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#genre)
-
-## [Support](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#support)
-
-## [Histoire du jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#histoire-du-jeu)
+* [Introduction](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#introduction)
+* [Contexte](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#contexte)
+* [Genre](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#genre)
+* [Support](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#support)
+* [Histoire du jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/3.-Aper%C3%A7u#histoire-du-jeu)
