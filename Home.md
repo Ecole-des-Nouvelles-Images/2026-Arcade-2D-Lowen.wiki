@@ -3,4 +3,4 @@
 
 
 
-**Bubble Up! , de Lowen**
+**Bubble Up! , des Divas**
