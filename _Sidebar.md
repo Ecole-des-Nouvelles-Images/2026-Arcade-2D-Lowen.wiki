@@ -22,4 +22,4 @@
 
 ## [Sons et Musique](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/7.-Sons-et-Musique)
 * [Effets Sonore](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/7.-Sons-et-Musique#effet-sonores)
-* [Musiques]()
+* [Musiques](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/7.-Sons-et-Musique#musiques)
