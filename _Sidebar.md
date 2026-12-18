@@ -18,7 +18,7 @@
 * [Modes de jeu](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/4.-Gameplay#interaction-avec-les-autres-joueurs)
 
 ## [Controle](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/Controle)
-
+*[Input](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/Controle#input)
 
 ## [Sons et Musique](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/7.-Sons-et-Musique)
 * [Effets Sonore](https://github.com/Ecole-des-Nouvelles-Images/2026-Arcade-2D-Lowen/wiki/7.-Sons-et-Musique#effet-sonores)
